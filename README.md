@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Holberton Challenge
 *View the project live at **[projects.nebuloid.dev/holberton-challenge](https://projects.nebuloid.dev/holberton-challenge/)**.*
 
